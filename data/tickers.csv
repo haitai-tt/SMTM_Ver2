@@ -1,0 +1,92 @@
+Symbol,Name,Market
+SPY,SPDR S&P 500 ETF Trust,US
+QRFT,Alpha Architect U.S. Quantitative Value ETF,US
+SH,ProShares Short S&P500,US
+QQQ,Invesco QQQ Trust,US
+PSQ,ProShares Short QQQ,US
+IWM,iShares Russell 2000 ETF,US
+VNQ,Vanguard Real Estate ETF,US
+EFA,iShares MSCI EAFE ETF,US
+BIL,SPDR Bloomberg 1-3 Month T-Bill ETF,US
+SHV,iShares Short Treasury Bond ETF,US
+TIP,iShares TIPS Bond ETF,US
+IEF,iShares 7-10 Year Treasury Bond ETF,US
+UST,ProShares Ultra 7-10 Year Treasury,US
+LTPZ,PIMCO 15+ Year U.S. TIPS Index ETF,US
+EDV,Vanguard Extended Duration Treasury ETF,US
+TLT,iShares 20+ Year Treasury Bond ETF,US
+LQD,iShares iBoxx $ Investment Grade Corporate Bond ETF,US
+HYG,iShares iBoxx $ High Yield Corporate Bond ETF,US
+VCLT,Vanguard Long-Term Corporate Bond ETF,US
+BND,Vanguard Total Bond Market ETF,US
+BWX,SPDR Bloomberg International Treasury Bond ETF,US
+EMB,iShares J.P. Morgan USD Emerging Markets Bond ETF,US
+VWO,Vanguard FTSE Emerging Markets ETF,US
+VGK,Vanguard FTSE Europe ETF,US
+VEA,Vanguard FTSE Developed Markets ETF,US
+SCZ,iShares MSCI EAFE Small-Cap ETF,US
+EWJ,iShares MSCI Japan ETF,US
+MCHI,iShares MSCI China ETF,US
+INDA,iShares MSCI India ETF,US
+EMLC,VanEck J.P. Morgan EM Local Currency Bond ETF,US
+DBC,Invesco DB Commodity Index Tracking Fund,US
+GSG,iShares S&P GSCI Commodity-Indexed Trust,US
+IAU,iShares Gold Trust,US
+AMD,AMD,US
+LEU,샌트러스 에너지,US
+SMR,뉴스케일파워,US
+069500,KODEX 200,KR
+360750,TIGER 미국S&P500,KR
+379800,KODEX 미국S&P500,KR
+143850,TIGER 미국S&P500선물(H),KR
+225030,TIGER 미국S&P500선물인버스(H),KR
+133690,TIGER 미국나스닥100,KR
+409810,KODEX 미국나스닥100선물인버스(H),KR
+280930,KODEX 미국러셀2000(H),KR
+182480,TIGER 미국MSCI리츠(합성 H),KR
+294400,KOSEF 200TR,KR
+114800,KODEX 인버스,KR
+226980,KODEX 200 중소형,KR
+229200,KODEX 코스닥150,KR
+251340,KODEX 코스닥150선물인버스,KR
+195930,TIGER 유로스탁스50(합성 H),KR
+251350,KODEX 선진국MSCI World,KR
+195970,ARIRANG 선진국MSCI(합성 H),KR
+195980,ARIRANG 신흥국MSCI(합성 H),KR
+241180,TIGER 일본니케이225,KR
+283580,KODEX 차이나CSI300,KR
+453810,KODEX 인도Nifty50,KR
+329750,TIGER 미국달러단기채권액티브,KR
+305080,TIGER 미국채10년선물,KR
+476760,ACE 미국30년국채액티브(H),KR
+304660,KODEX 미국채울트라30년선물(H),KR
+468370,Kodex iShares 미국인플레이션국채액티브,KR
+468630,Kodex iShares 미국투자등급회사채액티브,KR
+468380,Kodex iShares 미국하이일드액티브,KR
+332610,ARIRANG 미국단기우량회사채,KR
+332620,ARIRANG 미국장기우량회사채,KR
+182490,TIGER 단기선진하이일드(합성 H),KR
+449170,TIGER KOFR금리액티브(합성),KR
+148070,KOSEF 국고채10년,KR
+385560,KBSTAR KIS국고채30년Enhanced,KR
+430500,KOSEF 물가채KIS,KR
+284430,KODEX 200미국채혼합,KR
+273130,KODEX 종합채권(AA-이상)액티브,KR
+261220,KODEX WTI원유선물(H),KR
+271060,KODEX 3대농산물선물(H),KR
+160580,TIGER 구리실물,KR
+411060,ACE KRX금현물,KR
+132030,KODEX 골드선물(H),KR
+005930,삼성전자,KR
+000660,SK하이닉스,KR
+207940,삼성바이오로직스,KR
+373220,LG에너지솔루션,KR
+005380,현대자동차,KR
+051910,LG화학,KR
+000270,기아,KR
+035420,NAVER,KR
+105560,KB금융,KR
+012450,한화에어로스페이스,KR
+379810,KODEX 미국 나스닥100,KR
+489250,KODEX 미국배당다우존스,KR
+USD/KRW,USD/KRW Exchange Rate,FX
